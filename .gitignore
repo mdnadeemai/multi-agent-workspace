@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.local
+.env.*
+*.key
+*.pem
+secrets/
+
+# Private / internal files
+# Add patterns here for anything you don't want public
+# e.g., real lead sheets, internal financial data
+
+# Private content examples
+# channels/blog/drafts/PRIVATE-*
+# leads/REAL-*
+
+# Local AI tool state
+.claude/settings.local.json
+.obsidian/
+.playwright-mcp/
+
+# Node (if any tooling is added)
+node_modules/
+npm-debug.log*
+
+# Python (if any tooling is added)
+__pycache__/
+*.py[cod]
+.venv/
